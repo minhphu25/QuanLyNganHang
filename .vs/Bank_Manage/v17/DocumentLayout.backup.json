@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|d:\\lap trinh\\lt_window\\bank_manage (1).1\\bank_manage\\bank_manage\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|solutionrelative:bank_manage\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/MSI_SQLEXPRESS/banking/True/SqlTable/dbo.quantrivien.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\bank_manage\\formguitien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|solutionrelative:bank_manage\\formguitien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\bank_manage\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|solutionrelative:bank_manage\\formdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\bank_manage\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|solutionrelative:bank_manage\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/MSI_SQLEXPRESS/banking/True/SqlTable/dbo.taikhoan.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\bank_manage\\formtaotaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|solutionrelative:bank_manage\\formtaotaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\bank_manage\\formxoataikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|solutionrelative:bank_manage\\formxoataikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\bank_manage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9EDD3B47-D2A8-459F-B462-794B88B24206}|Bank_Manage\\Bank_Manage.csproj|solutionrelative:bank_manage\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormGuiTien.cs",
+              "DocumentMoniker": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormGuiTien.cs",
+              "RelativeDocumentMoniker": "Bank_Manage\\FormGuiTien.cs",
+              "ToolTip": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormGuiTien.cs",
+              "RelativeToolTip": "Bank_Manage\\FormGuiTien.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAIwJEAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T05:30:08.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "Bank_Manage\\FormDangNhap.cs",
+              "ToolTip": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormDangNhap.cs [Design]",
+              "RelativeToolTip": "Bank_Manage\\FormDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-06T00:24:22.562Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.quantrivien.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/MSI_SQLEXPRESS/banking/True/SqlTable/dbo.quantrivien.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/MSI_SQLEXPRESS/banking/True/SqlTable/dbo.quantrivien.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-05T16:55:06.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dbo.taikhoan.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/MSI_SQLEXPRESS/banking/True/SqlTable/dbo.taikhoan.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/MSI_SQLEXPRESS/banking/True/SqlTable/dbo.taikhoan.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-06-05T16:39:24.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormTaoTaiKhoan.cs",
+              "DocumentMoniker": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormTaoTaiKhoan.cs",
+              "RelativeDocumentMoniker": "Bank_Manage\\FormTaoTaiKhoan.cs",
+              "ToolTip": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormTaoTaiKhoan.cs",
+              "RelativeToolTip": "Bank_Manage\\FormTaoTaiKhoan.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAMwIwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T15:31:04.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormDangNhap.cs",
+              "DocumentMoniker": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormDangNhap.cs",
+              "RelativeDocumentMoniker": "Bank_Manage\\FormDangNhap.cs",
+              "ToolTip": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormDangNhap.cs",
+              "RelativeToolTip": "Bank_Manage\\FormDangNhap.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwC4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-05T12:42:39.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\DataProvider.cs",
+              "RelativeDocumentMoniker": "Bank_Manage\\DataProvider.cs",
+              "ToolTip": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\DataProvider.cs",
+              "RelativeToolTip": "Bank_Manage\\DataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T07:16:40.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormXoaTaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\FormXoaTaiKhoan.cs",
+              "RelativeDocumentMoniker": "Bank_Manage\\FormXoaTaiKhoan.cs",
+              "ToolTip": "C:\\Users\\Tien\\Downloads\\Bank_Manage\\Bank_Manage\\FormXoaTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T06:29:53.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Lap Trinh\\Lt_window\\Bank_Manage (1).1\\Bank_Manage\\Bank_Manage\\Form1.cs",
+              "RelativeDocumentMoniker": "Bank_Manage\\Form1.cs",
+              "ToolTip": "C:\\Users\\Tien\\Downloads\\Bank_Manage\\Bank_Manage\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T06:16:26.773Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

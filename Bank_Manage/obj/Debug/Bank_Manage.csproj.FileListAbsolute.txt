@@ -1,0 +1,156 @@
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe.config
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.pdb
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.AssemblyReference.cache
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Form1.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormChuyenKhoan.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormGuiTien.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormKiemTraSoDu.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormRutTien.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Properties.Resources.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.GenerateResource.cache
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.CoreCompileInputs.cache
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Man.2162C352.Up2Date
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.exe
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.pdb
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormHome.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\Guna.UI2.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormXoaTaiKhoan.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDoiMatKhau.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDangNhap.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormQuenMatKhau.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormTaoTaiKhoan.resources
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.xml
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.xml
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.xml
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Tien\source\repos\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe.config
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.pdb
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\Guna.UI2.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.AssemblyReference.cache
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Form1.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormChuyenKhoan.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDangNhap.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDoiMatKhau.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormGuiTien.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormHome.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormKiemTraSoDu.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormQuenMatKhau.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormRutTien.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormTaoTaiKhoan.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormXoaTaiKhoan.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Properties.Resources.resources
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.GenerateResource.cache
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.CoreCompileInputs.cache
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Man.2162C352.Up2Date
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.exe
+C:\Users\pc\OneDrive\Documents\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.pdb
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.AssemblyReference.cache
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Form1.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormChuyenKhoan.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDangNhap.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDoiMatKhau.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormGuiTien.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormHome.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormKiemTraSoDu.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormQuenMatKhau.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormRutTien.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormTaoTaiKhoan.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormXoaTaiKhoan.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Properties.Resources.resources
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.GenerateResource.cache
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.CoreCompileInputs.cache
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.exe
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.pdb
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe.config
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.pdb
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\Guna.UI2.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.xml
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.xml
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.xml
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.xml
+C:\Users\Tien\Downloads\Bank_Manage\Bank_Manage\obj\Debug\Bank_Man.2162C352.Up2Date
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe.config
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.exe
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\Bank_Manage.pdb
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.Interfaces.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\FontAwesome.Sharp.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\Guna.UI2.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.dll
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\EPPlus.xml
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Buffers.xml
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Memory.xml
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Numerics.Vectors.xml
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\bin\Debug\System.Security.Cryptography.Xml.xml
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.AssemblyReference.cache
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Form1.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormChuyenKhoan.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDangNhap.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormDoiMatKhau.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormGuiTien.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormHome.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormKiemTraSoDu.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormQuenMatKhau.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormRutTien.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormTaoTaiKhoan.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.FormXoaTaiKhoan.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.Properties.Resources.resources
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.GenerateResource.cache
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.csproj.CoreCompileInputs.cache
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Man.2162C352.Up2Date
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.exe
+D:\Lap Trinh\Lt_window\Bank_Manage (1).1\Bank_Manage\Bank_Manage\obj\Debug\Bank_Manage.pdb
